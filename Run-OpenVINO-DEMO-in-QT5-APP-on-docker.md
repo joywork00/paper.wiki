@@ -14,6 +14,11 @@ openVINO所提供最重要的功能是Model Optimizer以及Inference Engine，�
 4.使用者可透過openVINO Toolkit與Inference Engine進行溝通整合。<br>
 
 ## 2. QT5
+Qt Quick是Qt5中使用的使用者介面技術，Qt Quick的本身是多種技術的集合：<br>
+1.QML - 標記語言使用者介面<br>
+2.JavaScript - 動態指令碼語言<br>
+3.Qt C++ - 高度便攜增強的C++庫<br>
+與HTML類似，QML是一種標記性語言。元素被標記在QtQuick的花括號Item{}中。它為建立使用者介面、開發人員高效性、易於閱讀性而設計。使用者介面可以使用JavaScript程式碼來增強。QtQuick能夠很容易使用QtC++來擴充套件自己的本地功能。簡而言之UI被稱為前端，本地部分稱為後端。這可以讓你從使用者介面部分分割應用程式的密集計算和本地操作。
 ## 3. Docker
 
 # 三.
