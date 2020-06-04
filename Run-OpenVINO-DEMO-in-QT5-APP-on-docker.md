@@ -14,7 +14,8 @@ openVINO所提供最重要的功能是Model Optimizer以及Inference Engine，�
 4.使用者可透過openVINO Toolkit與Inference Engine進行溝通整合。<br>
 
 ## 2. QT5
-Qt是一个跨平台的 C++ 开发库，主要用来开发图形用户界面（Graphical User Interface，GUI）程序，当然也可以开发不带界面的命令行（Command User Interface，CUI）程序。<br>
+
+Qt是一個跨平台的 C++ 開發庫，主要用來開發圖形用戶界面（Graphical User Interface，GUI）程序，當然也可以開發不帶界面的命令行（Command User Interface，CUI）程序。<br>
 
 Qt Quick是Qt5中使用的使用者介面技術，Qt Quick的本身是多種技術的集合：<br>
 1.QML - 標記語言使用者介面<br>
