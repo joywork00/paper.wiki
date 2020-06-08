@@ -29,8 +29,8 @@ Docker 是開放原始碼專案，將應用程式自動化部署為可攜式且�
 開發人員可以使用 Windows、Linux 或 macOS 上的開發環境。 在開發電腦上，開發人員執行的 Docker 主機是 Docker 映像部署所在，包括應用程式及其相依性。 在 Linux 或 Mac 上工作的開發人員會使用 Linux 型的 Docker 主機，他們只能建立適用於 Linux 容器的映像。 （在 Mac 上工作的開發人員可以從 macOS 編輯代碼或運行 Docker CLI，但截至本文編寫時，容器不會直接在 macOS 上運行。在 Windows 上工作的開發人員可以為 Linux 或 Windows 容器創建映射。
 # 三.實做過程
 首先須先撰寫一隻QT5 APP，並將OPENVINO DEMO與其結合，本文使用的方法是將OPENVINO inference code 移植進QT裡運行，以達到在QT中呈現OPENVINO影像之目的。<br>
-此作法易遇到下列問題：
-1.移植C++程式容易缺少引用library與.so檔
-2.原生OPENVINO g++版本與QT5 g++版本不相同，編譯上可能出現錯誤
+此作法易遇到下列問題： <br>
+1.移植C++程式容易缺少引用library與.so檔 <br>
+2.原生OPENVINO g++版本與QT5 g++版本不相同，編譯上可能出現錯誤 <br>
 3.
 
