@@ -33,4 +33,5 @@ Docker 是開放原始碼專案，將應用程式自動化部署為可攜式且�
 1.移植C++程式容易缺少引用library與.so檔 <br>
 2.原生OPENVINO g++版本與QT5 g++版本不相同，編譯上可能出現錯誤 <br>
 在搬動程式碼的過程中容易出現多個Error，此時需適時修改部份OPENVINO原生程式碼，這部份可能佔用整個實做較為大部份的時間。 <br>
-在QT中使用pushButton、label作出簡易的UI界面。
+在QT中使用pushButton、label作出簡易的UI界面。<br> 
+![avatar](https://github.com/joywork00/images/blob/master/qt_UI.png?raw=true)
