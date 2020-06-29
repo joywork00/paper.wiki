@@ -37,4 +37,6 @@ Docker 是開放原始碼專案，將應用程式自動化部署為可攜式且�
 在QT中使用pushButton、label作出簡易的UI界面。<br> 
 ![avatar](https://github.com/joywork00/images/blob/master/qt_UI.png?raw=true)
 ## 二.
-開始製作Docker images，開始製作可運行QT5與Openvino Demo
+開始製作Docker images，開始製作可運行QT5與Openvino Demo的docker image，該步驟的重點在於撰寫Dockerfile，在建構Dockerfile時必須盡量簡化image的大小，本次選擇的方法是修改Openvino安裝腳本，將一些多餘不需要的安裝包和範例去掉，使他在安裝時只安裝所需的東西，並將Openvino範例與QT5 APP事先在封裝前建構好，即可只將結果打包進去，可減少在建構過程中還要安裝c++依賴項，這可縮減許多空間。
+## 三.
+
